@@ -1,0 +1,33 @@
+**English**
+
+- [Home](Home)
+- [Installation](Installation)
+- [Quick Start](Quick-Start)
+- [Input API](Input-API)
+- [Calibration and Accessibility Profile](Calibration-and-Accessibility-Profile)
+- [Dwell and UI Components](Dwell-and-UI-Components)
+- [Host Hooks](Host-Hooks)
+- [Multiplayer](Multiplayer)
+- [Mouse Fallback](Mouse-Fallback)
+- [Debug Overlay](Debug-Overlay)
+- [Bridges](Bridges)
+- [Protocol](Protocol)
+- [Testing](Testing)
+- [Troubleshooting](Troubleshooting)
+
+**Português**
+
+- [Início](Inicio)
+- [Instalação](Instalacao)
+- [Início rápido](Inicio-Rapido)
+- [API de entrada](API-de-Entrada)
+- [Calibração e perfil de acessibilidade](Calibracao-e-Perfil-de-Acessibilidade)
+- [Dwell e componentes de interface](Dwell-e-Componentes-de-Interface)
+- [Ganchos do host](Ganchos-do-Host)
+- [Multijogador](Multijogador)
+- [Mouse e teclado](Mouse-e-Teclado)
+- [Painel de depuração](Painel-de-Depuracao)
+- [Bridges do sensor](Bridges-do-Sensor)
+- [Protocolo](Protocolo)
+- [Testes](Testes)
+- [Solução de problemas](Solucao-de-Problemas)
